@@ -1,4 +1,4 @@
-Annoying Smart Alarm Clock
+# Annoying Smart Alarm Clock
 
 CPE 301 – Embedded Systems Design
 Final Project – Fall 2026
