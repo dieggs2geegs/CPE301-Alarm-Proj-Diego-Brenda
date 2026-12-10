@@ -5,11 +5,11 @@ Final Project – Fall 2026
 
 Brenda Huaman Solano & Diego Garcia
 
-* Description: 
+Description: 
 
 Our project consists of a smart alarm clock designed to help users who have difficulty getting out of bed. Unlike conventional alarms, our system uses a pressure sensor to detect whether the user is still in bed. During normal alarm operation, the alarm continues making noise until the user remains out of bed for 10 continuous seconds.
 
-* Main Features:
+Main Features:
 
 - Arduino Mega 2560 microcontroller
 - RTC-based timekeeping
