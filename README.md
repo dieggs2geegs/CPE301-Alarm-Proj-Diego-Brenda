@@ -19,3 +19,7 @@ Our project consists of a smart alarm clock designed to help users who have diff
 - Interrupt-based start button
 - Timestamped sensor readings
 - Register-level implementation of GPIO, ADC, and UART
+
+### Project Demo Video:
+
+[Watch or Download the Full Demo Video (272 MB)](video-output-AA9012AD-2613-4E25-95BE-74B6717EA6E3-1.mov)
