@@ -1,9 +1,8 @@
 # Annoying Smart Alarm Clock
 
-## CPE 301 – Embedded Systems Design
-Final Project – Fall 2026
+## CPE 301 – Embedded Systems Design Final Project – Fall 2026
 
-## Brenda Huaman Solano & Diego Garcia
+### Brenda Huaman Solano & Diego Garcia
 
 ### Description: 
 
