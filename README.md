@@ -22,4 +22,4 @@ Our project consists of a smart alarm clock designed to help users who have diff
 
 ### Project Demo Video:
 
-[Watch or Download the Full Demo Video (272 MB)](video-output-AA9012AD-2613-4E25-95BE-74B6717EA6E3-1.mov)
+[Watch or Download the Full Demo Video (272 MB)]([video-output-AA9012AD-2613-4E25-95BE-74B6717EA6E3-1.mov](https://github.com/dieggs2geegs/CPE301-Alarm-Proj-Diego-Brenda/releases/download/v1.0-media/video-output-AA9012AD-2613-4E25-95BE-74B6717EA6E3-1.mov))
